@@ -1,0 +1,37 @@
+
+
+header{ text-align: center;
+   font-size: 30px; 
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   color: brown;
+
+}
+body{
+    background-color: bisque;
+    
+}
+nav{
+    display: inline-block; width: 300px;
+    border: 1px solid black;
+}
+
+
+h2{
+
+    text-align: center;
+    color: tomato;
+    
+}
+p{
+    text-align: center;
+
+}
+h3{
+    color: black;
+    
+
+}
+section{
+    display: inline-block;width: 300px;
+    border: 1px solid black;
+}
